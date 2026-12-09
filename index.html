@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xebb (CRW) — Ethereum Mainnet</title>
+<meta name="description" content="Xebb (CRW) is a fixed-supply ERC-20 token on Ethereum Mainnet. 100,000,000 CRW, no mint, no tax, no owner controls. Liquidity permanently locked.">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0a0c14; color: #e8eaf2; font-family: Georgia, 'Times New Roman', serif; line-height: 1.6; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 48px 24px 64px; }
+  header { text-align: center; padding: 32px 0 8px; }
+  header img { width: 160px; height: 160px; border-radius: 50%; }
+  h1 { font-size: 44px; letter-spacing: 1px; margin-top: 18px; }
+  .ticker { color: #7dd3fc; font-size: 20px; letter-spacing: 3px; }
+  .tagline { color: #a7adc2; font-style: italic; margin-top: 8px; }
+  section { margin-top: 40px; }
+  h2 { font-size: 22px; border-bottom: 1px solid #232840; padding-bottom: 8px; margin-bottom: 14px; color: #f3f4fa; }
+  p { color: #c6cbdd; margin-bottom: 12px; }
+  .contract { background: #121627; border: 1px solid #232840; border-radius: 10px; padding: 16px; text-align: center; word-break: break-all; font-family: 'Courier New', monospace; font-size: 15px; }
+  .contract button { margin-top: 10px; background: #1d2440; color: #e8eaf2; border: 1px solid #39406b; border-radius: 6px; padding: 6px 16px; cursor: pointer; font-family: inherit; }
+  .contract button:hover { background: #28315c; }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: 8px 6px; border-bottom: 1px solid #1a1f36; color: #c6cbdd; }
+  td:first-child { color: #8b93ad; width: 42%; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .links a { background: #121627; border: 1px solid #232840; border-radius: 8px; padding: 9px 16px; color: #7dd3fc; text-decoration: none; }
+  .links a:hover { border-color: #39406b; }
+  .founder { display: flex; gap: 18px; align-items: flex-start; background: #121627; border: 1px solid #232840; border-radius: 10px; padding: 18px; }
+  .founder div p { margin-bottom: 6px; }
+  footer { margin-top: 48px; text-align: center; color: #5d6480; font-size: 13px; }
+  a { color: #7dd3fc; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="logo.png" alt="Xebb (CRW) logo">
+    <h1>XEBB</h1>
+    <div class="ticker">$CRW</div>
+    <p class="tagline">A personal crypto savings vehicle, built in the open.</p>
+  </header>
+
+  <section>
+    <h2>Contract Address</h2>
+    <div class="contract">
+      <span id="addr">0xef8a0bc68b0b3637d1b1c9c785aec8c8b51635b6</span><br>
+      <button onclick="navigator.clipboard.writeText(document.getElementById('addr').textContent).then(()=>{this.textContent='Copied';setTimeout(()=>this.textContent='Copy address',1500)})">Copy address</button>
+    </div>
+  </section>
+
+  <section>
+    <h2>About</h2>
+    <p>Xebb (CRW) is a fixed-supply ERC-20 token on Ethereum Mainnet, launched on December 8, 2026 by Xebb and Company. The entire supply of 100,000,000 CRW was minted once, at launch, to the deployer. The contract is a plain, verified ERC-20: there is no mint function, no transaction tax, and no owner controls of any kind — nobody can change the rules after the fact.</p>
+    <p>10,175,000 CRW (10.175% of supply) was distributed by public airdrop to 1,535 wallets. The Uniswap V3 liquidity (WETH/CRW, 1% fee tier) is <strong>permanently locked</strong>: both liquidity position NFTs were transferred to the burn address, so the pool's liquidity can never be withdrawn by anyone.</p>
+  </section>
+
+  <section>
+    <h2>Token Facts</h2>
+    <table>
+      <tr><td>Network</td><td>Ethereum Mainnet</td></tr>
+      <tr><td>Total / Max Supply</td><td>100,000,000 CRW (fixed)</td></tr>
+      <tr><td>Decimals</td><td>18</td></tr>
+      <tr><td>Mint function</td><td>None — supply can never increase</td></tr>
+      <tr><td>Transaction tax</td><td>None</td></tr>
+      <tr><td>Owner controls</td><td>None</td></tr>
+      <tr><td>Airdrop</td><td>10,175,000 CRW to 1,535 wallets (completed Dec 8, 2026)</td></tr>
+      <tr><td>Exchange</td><td>Uniswap V3 — WETH/CRW, 1% fee tier</td></tr>
+      <tr><td>Liquidity</td><td>Permanently locked (LP NFTs held by the burn address)</td></tr>
+      <tr><td>Contract source</td><td>Verified on Etherscan (Exact Match)</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Founder</h2>
+    <div class="founder">
+      <div>
+        <p><strong>Caleb Ryan Wilfong</strong> — Founder, Xebb and Company</p>
+        <p>Xebb (CRW) was created and is maintained by Caleb Ryan Wilfong of Xebb and Company, a creative studio in Columbia, Missouri. All project announcements are made through the official channels below.</p>
+        <p>
+          X: <a href="https://x.com/calebwilfong">@calebwilfong</a> ·
+          Telegram: <a href="https://t.me/calebryanwilfong">@calebryanwilfong</a> ·
+          GitHub: <a href="https://github.com/Xebb-N-Company">Xebb-N-Company</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Official Links</h2>
+    <div class="links">
+      <a href="https://etherscan.io/token/0xef8a0bc68b0b3637d1b1c9c785aec8c8b51635b6">Etherscan</a>
+      <a href="https://app.uniswap.org/explore/pools/ethereum/0x6009313fdaf5a5edbf1186ce8b8b8655f54d2e70">Uniswap Pool</a>
+      <a href="https://www.geckoterminal.com/eth/pools/0x6009313fdaf5a5edbf1186ce8b8b8655f54d2e70">GeckoTerminal</a>
+      <a href="https://x.com/calebwilfong">X (Twitter)</a>
+      <a href="https://t.me/calebryanwilfong">Telegram</a>
+      <a href="https://github.com/Xebb-N-Company/xebb-crw">GitHub</a>
+    </div>
+  </section>
+
+  <footer>Xebb (CRW) · Xebb and Company · This page is the official project website for the CRW token.</footer>
+</div>
+</body>
+</html>
