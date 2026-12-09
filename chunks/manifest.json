@@ -1,0 +1,232 @@
+[
+ {
+  "file": "chunks/batch-3-chunk-1.txt",
+  "batch": 3,
+  "chunk": 1,
+  "count": 50,
+  "amountEach": 10000,
+  "first": "0x64b230d4d75a8f12fa6c252b1e46c57a196e8833",
+  "last": "0x0451dc7b247bbfb528b3f9881512ced65b47fac1",
+  "balance_after": 5675000
+ },
+ {
+  "file": "chunks/batch-3-chunk-2.txt",
+  "batch": 3,
+  "chunk": 2,
+  "count": 50,
+  "amountEach": 10000,
+  "first": "0x768fb85fe1c89502e49440c54ade996930c49604",
+  "last": "0x79725f00e373a467009cc745a4f20bf4ae29706e",
+  "balance_after": 5175000
+ },
+ {
+  "file": "chunks/batch-4-chunk-1.txt",
+  "batch": 4,
+  "chunk": 1,
+  "count": 50,
+  "amountEach": 5000,
+  "first": "0x7f8f1810ef2d1965d7cf96a1c1199e0637727cc9",
+  "last": "0x2356f9d179ae82e8d8f8fce85dd47a237a3e79bb",
+  "balance_after": 4925000
+ },
+ {
+  "file": "chunks/batch-4-chunk-2.txt",
+  "batch": 4,
+  "chunk": 2,
+  "count": 50,
+  "amountEach": 5000,
+  "first": "0x6fa0bfc6e1df913d744c61aef25f300d7de41111",
+  "last": "0xa35d35f9d9f96aada94278cf625526110829b699",
+  "balance_after": 4675000
+ },
+ {
+  "file": "chunks/batch-5-chunk-1.txt",
+  "batch": 5,
+  "chunk": 1,
+  "count": 50,
+  "amountEach": 5000,
+  "first": "0xad692cbbaddf01f493f8afe6c948c31d715932c7",
+  "last": "0x8c324d676c6aa11b3132936c3ed2a69edd19099f",
+  "balance_after": 4425000
+ },
+ {
+  "file": "chunks/batch-5-chunk-2.txt",
+  "batch": 5,
+  "chunk": 2,
+  "count": 50,
+  "amountEach": 5000,
+  "first": "0xf72837a9fce033d57094f52e4f88f129502fa067",
+  "last": "0xa90c7cdb553332948e2943431436117ecfb1e781",
+  "balance_after": 4175000
+ },
+ {
+  "file": "chunks/batch-5-chunk-3.txt",
+  "batch": 5,
+  "chunk": 3,
+  "count": 50,
+  "amountEach": 5000,
+  "first": "0x619f514880cdcf3439edd948ece1cd01d9563f89",
+  "last": "0x115d0a42f5dd6fabf392edd0831932875b3ffb22",
+  "balance_after": 3925000
+ },
+ {
+  "file": "chunks/batch-5-chunk-4.txt",
+  "batch": 5,
+  "chunk": 4,
+  "count": 50,
+  "amountEach": 5000,
+  "first": "0x0fa8f2aaccbbbf0d48a506b768d5ff60bf4b89ee",
+  "last": "0xb05cf471417db55ec6c24c86746de48bce035901",
+  "balance_after": 3675000
+ },
+ {
+  "file": "chunks/batch-6-chunk-1.txt",
+  "batch": 6,
+  "chunk": 1,
+  "count": 50,
+  "amountEach": 5000,
+  "first": "0x5b6ec8d7baea094058b49126a03f2a4ff18a64d5",
+  "last": "0x42ca6e3cbf2828c5fb170f2772b816ddd2c8694a",
+  "balance_after": 3425000
+ },
+ {
+  "file": "chunks/batch-6-chunk-2.txt",
+  "batch": 6,
+  "chunk": 2,
+  "count": 50,
+  "amountEach": 5000,
+  "first": "0xd687bed0a025188a27745f031e458b1624c9cc66",
+  "last": "0x7184d1a5a90c9a410bb7f597c12fc37a83d97dbc",
+  "balance_after": 3175000
+ },
+ {
+  "file": "chunks/batch-6-chunk-3.txt",
+  "batch": 6,
+  "chunk": 3,
+  "count": 50,
+  "amountEach": 5000,
+  "first": "0x94a8e9819b63cbaf434afd5531d1e0adcb78874b",
+  "last": "0x5b08b2fdbb0e693dd00484a2e8601cf8f5181187",
+  "balance_after": 2925000
+ },
+ {
+  "file": "chunks/batch-6-chunk-4.txt",
+  "batch": 6,
+  "chunk": 4,
+  "count": 50,
+  "amountEach": 5000,
+  "first": "0xda2aa32c4d9598504ba99ce6ef1091ab88888888",
+  "last": "0x4bd4bd35682aae373d437d2b79f6f054a4c53397",
+  "balance_after": 2675000
+ },
+ {
+  "file": "chunks/batch-7-chunk-1.txt",
+  "batch": 7,
+  "chunk": 1,
+  "count": 50,
+  "amountEach": 5000,
+  "first": "0xbeedd60f4ae51ddf06267da77ecd690ac5d3a001",
+  "last": "0xe17b0f77878822ea36d428f0c93f65c073533091",
+  "balance_after": 2425000
+ },
+ {
+  "file": "chunks/batch-7-chunk-2.txt",
+  "batch": 7,
+  "chunk": 2,
+  "count": 50,
+  "amountEach": 5000,
+  "first": "0xc476fb435fa6e6372d12b9134a4649ff17fce021",
+  "last": "0x4c585e14ef46959588714f31cc8e1e60acfa7c5c",
+  "balance_after": 2175000
+ },
+ {
+  "file": "chunks/batch-7-chunk-3.txt",
+  "batch": 7,
+  "chunk": 3,
+  "count": 50,
+  "amountEach": 5000,
+  "first": "0x4f295d711f77cb9a1e4e65072ff74170de408d38",
+  "last": "0xe9ca72417a9a40ed8a83823a74c5bb4d7e604a18",
+  "balance_after": 1925000
+ },
+ {
+  "file": "chunks/batch-7-chunk-4.txt",
+  "batch": 7,
+  "chunk": 4,
+  "count": 50,
+  "amountEach": 5000,
+  "first": "0x021f9d8351c3d2ea409c36e672e959636e8b9850",
+  "last": "0x2a255bbc99f9342979fc5a05a7eec7019222de4b",
+  "balance_after": 1675000
+ },
+ {
+  "file": "chunks/batch-8-chunk-1.txt",
+  "batch": 8,
+  "chunk": 1,
+  "count": 50,
+  "amountEach": 5000,
+  "first": "0x04fa4b066158efb4231bdf291c5ec99e475ca218",
+  "last": "0x6d5cef8f3f998c47a52e27d3e28caecc8ada9693",
+  "balance_after": 1425000
+ },
+ {
+  "file": "chunks/batch-8-chunk-2.txt",
+  "batch": 8,
+  "chunk": 2,
+  "count": 50,
+  "amountEach": 5000,
+  "first": "0x34495dca57890d33999fd34d0b66b28c45cf2048",
+  "last": "0x4309fe6bcccda0627d1b2377f9e0f1d5175af70c",
+  "balance_after": 1175000
+ },
+ {
+  "file": "chunks/batch-8-chunk-3.txt",
+  "batch": 8,
+  "chunk": 3,
+  "count": 50,
+  "amountEach": 5000,
+  "first": "0x466ba3edd0783b0e0e675b50e7e59396b0433064",
+  "last": "0xfb74767c1ce1aada0a0e114441173b57f8c1571b",
+  "balance_after": 925000
+ },
+ {
+  "file": "chunks/batch-8-chunk-4.txt",
+  "batch": 8,
+  "chunk": 4,
+  "count": 50,
+  "amountEach": 5000,
+  "first": "0xf33368d19b095242f287b1264e97f51e29333301",
+  "last": "0x0785a40a1112cd430002824e7118f70c34800569",
+  "balance_after": 675000
+ },
+ {
+  "file": "chunks/batch-9-chunk-1.txt",
+  "batch": 9,
+  "chunk": 1,
+  "count": 50,
+  "amountEach": 5000,
+  "first": "0x56bf776a338a6af99e890c55f9851d134cf1973b",
+  "last": "0x4b58dd23fdddf1eee1d616e38b5b5a2f758df583",
+  "balance_after": 425000
+ },
+ {
+  "file": "chunks/batch-9-chunk-2.txt",
+  "batch": 9,
+  "chunk": 2,
+  "count": 50,
+  "amountEach": 5000,
+  "first": "0xc35c46c6a3c5390a50ac7f2116d350bcabcd83e1",
+  "last": "0xa7115a5df636acbb5f70336a238be0d237278a03",
+  "balance_after": 175000
+ },
+ {
+  "file": "chunks/batch-9-chunk-3.txt",
+  "batch": 9,
+  "chunk": 3,
+  "count": 35,
+  "amountEach": 5000,
+  "first": "0x2a66c35ca79ccdf7473d931eb03090a54c1471fd",
+  "last": "0x4b5c33c3c7a31bd108f5a99b64683b0056a62226",
+  "balance_after": 0
+ }
+]
